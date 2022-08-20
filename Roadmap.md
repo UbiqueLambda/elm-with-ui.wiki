@@ -16,6 +16,10 @@
 
 - `withPortionLength` (renderer-side)
 
+- [Gren-lang](https://github.com/gren-lang) port
+
+- [Roc-lang](http://roc-lang.org) port
+
 ## For a future 2.0
 
 - `withOnClick` should receive `Maybe msg`.
